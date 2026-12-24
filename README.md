@@ -62,6 +62,3 @@ Hospitality-Management-System/
 
 Shaurya Gupta
 
-📄 License
-
-This project is created for educational and learning purposes.
